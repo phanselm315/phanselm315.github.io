@@ -111,6 +111,7 @@ h2 { font: 700 30px/1.15 var(--sans); letter-spacing: -.02em; margin: 14px 0 36p
 .proof li span:first-child { color: var(--blue); }
 .links { display: flex; flex-wrap: wrap; gap: 4px 28px; margin-top: auto; padding-top: 20px; font: 600 15px var(--sans); }
 .links a { display: inline-flex; align-items: center; min-height: 44px; }
+.all-builds { margin-top: 28px; padding-top: 0; font-size: 16px; }
 
 /* Collapsible pane: blue "+" rotates to "x" when open */
 .pane { margin-top: 32px; border-top: 1px solid var(--rule-strong); border-bottom: 1px solid var(--rule); }
@@ -234,7 +235,7 @@ h2 { font: 700 30px/1.15 var(--sans); letter-spacing: -.02em; margin: 14px 0 36p
         </ol>
         <div class="links">
           <!-- Walkthrough video link goes here when ready -->
-          <a href="https://github.com/phanselm315/Finance-Engineering">See the code</a>
+          <a href="https://github.com/phanselm315/Remit-to-Cash">See the code</a>
         </div>
       </div>
       <div class="exhibit">
@@ -271,9 +272,6 @@ h2 { font: 700 30px/1.15 var(--sans); letter-spacing: -.02em; margin: 14px 0 36p
         <li><span>02</span><span>10 in production</span></li>
         <li><span>03</span><span>Used by about 100 consultants</span></li>
       </ol>
-      <div class="links">
-        <a href="https://github.com/phanselm315/Finance-Engineering">See the code</a>
-      </div>
     </article>
 
     <!-- Exhibit 3 -->
@@ -295,10 +293,12 @@ h2 { font: 700 30px/1.15 var(--sans); letter-spacing: -.02em; margin: 14px 0 36p
         <li><span>02</span><span>600+ automated tests</span></li>
         <li><span>03</span><span>Built on synthetic data</span></li>
       </ol>
-      <div class="links">
-        <a href="https://github.com/phanselm315/Finance-Engineering">See the architecture</a>
-      </div>
     </article>
+  </div>
+
+  <!-- One shared link for all three builds -->
+  <div class="links all-builds">
+    <a href="https://github.com/phanselm315/Finance-Engineering">See all three builds on GitHub</a>
   </div>
 
   <!-- Honest note on how the builds are made -->
@@ -358,7 +358,7 @@ h2 { font: 700 30px/1.15 var(--sans); letter-spacing: -.02em; margin: 14px 0 36p
     <li><span class="label">01</span><span>Start with the operating model: where the numbers come from, who owns them, what has to be true before they're reported.</span></li>
     <li><span class="label">02</span><span>Keep the math in code that gives the same answer every time.</span></li>
     <li><span class="label">03</span><span>Make every number traceable to its source.</span></li>
-    <li><span class="label">04</span><span>Put a person on every exception. Those are audit habits. AI made them cheaper to build.</span></li>
+    <li><span class="label">04</span><span>Put a person on every exception and try to find the new rule. Those are audit habits that AI just makes easier and cheaper to build.</span></li>
   </ol>
 </section>
 

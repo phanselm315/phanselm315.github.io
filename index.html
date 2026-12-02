@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peter Hanselmann, CPA | Finance operations and the systems that run them</title>
+<meta name="description" content="Peter Hanselmann, CPA. Fifteen years in private-capital finance, from audit and due diligence to running the finance function. I build finance operations that earn trust, and the systems that run them.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Peter Hanselmann, CPA | Finance operations and the systems that run them">
+<meta property="og:description" content="I build finance operations that earn trust, and the systems that run them.">
+<meta property="og:image" content="wacker_mark_512.png">
+<meta name="twitter:card" content="summary">
+<!-- Brand mark: place wacker_mark_512.png next to this file in the repo. -->
+<link rel="icon" type="image/png" href="wacker_mark_512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Spectral:ital,wght@0,400;0,500;1,400;1,500&display=swap">
+<style>
+/* Tokens: Wacker Advisors "Tick & Tie" */
+:root {
+  --paper: #F1EEE8;
+  --panel: #F6F4EF;
+  --ink: #26231D;
+  --blue: #2E5F7E;
+  --blue-hover: #24506C;
+  --blue-on-ink: #A9C6DA;
+  --muted: rgba(38, 35, 29, 0.76);
+  --rule: rgba(38, 35, 29, 0.14);
+  --rule-strong: rgba(38, 35, 29, 0.4);
+  --sans: Archivo, system-ui, sans-serif;
+  --serif: Spectral, Georgia, serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+/* Base (mobile first) */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--serif); font-size: 18px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ol, ul { margin: 0; }
+ol, ul { padding: 0; list-style: none; }
+a { color: var(--blue); text-underline-offset: 3px; transition: color .15s; }
+a:hover { color: var(--blue-hover); }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.section { padding: 64px 0; }
+.label { font-family: var(--mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+.label-blue { color: var(--blue); }
+.label-muted { color: var(--muted); }
+.muted { color: var(--muted); }
+h2 { font: 700 30px/1.15 var(--sans); letter-spacing: -.02em; margin: 14px 0 36px; }
+
+/* Buttons: 2px radius, solid ink or ghost outline */
+.btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 1px solid var(--ink); border-radius: 2px; font: 600 15px var(--sans); text-decoration: none; transition: transform .15s, background .15s; }
+.btn:hover { transform: translateY(-1px); }
+.btn-ink { background: var(--ink); color: var(--paper); }
+.btn-ink:hover { background: #3B372E; color: var(--paper); }
+.btn-ghost { color: var(--ink); }
+.btn-ghost:hover { background: rgba(38, 35, 29, .07); color: var(--ink); }
+.btn-small { padding: 0 16px; font-size: 14px; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+
+/* Nav */
+.nav { border-bottom: 1px solid var(--rule); }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px 20px; padding-top: 14px; padding-bottom: 14px; }
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand img { height: 28px; width: auto; display: block; }
+.brand-name { font: 700 17px var(--sans); letter-spacing: -.01em; }
+.brand-city { padding-left: 12px; border-left: 1px solid var(--rule-strong); }
+.nav-links { display: flex; align-items: center; gap: 28px; }
+.nav-links a:not(.btn) { display: none; font: 500 15px var(--sans); color: var(--ink); text-decoration: none; }
+.nav-links a:not(.btn):hover { text-decoration: underline; }
+
+/* 01 Hero */
+.hero { padding: 72px 0 64px; }
+.hero h1 { margin-top: 20px; max-width: 940px; font: 700 clamp(36px, 5.4vw, 68px)/1.05 var(--sans); letter-spacing: -.025em; }
+.hero-sub { margin-top: 28px; max-width: 680px; font-size: 20px; line-height: 1.55; color: var(--muted); }
+
+/* 02 Seats strip */
+.seats { border-top: 1px solid var(--rule-strong); border-bottom: 1px solid var(--rule); padding: 32px 0 36px; }
+.seats ul { display: flex; flex-wrap: wrap; gap: 10px 0; margin-top: 20px; font-size: 11.5px; line-height: 1.5; }
+.seats li:not(:last-child) { padding-right: 16px; margin-right: 16px; border-right: 1px solid var(--rule-strong); }
+.seats-quote { margin-top: 24px; max-width: 760px; font-style: italic; font-size: 20px; line-height: 1.5; }
+
+/* Exhibit pattern: narrative beside a boxed table */
+.two { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; }
+.exhibit { background: var(--paper); border: 1px solid var(--rule-strong); align-self: start; }
+.exhibit.on-paper { background: var(--panel); }
+.exhibit table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.45; }
+.exhibit th, .exhibit td { text-align: left; vertical-align: top; padding: 12px 16px; border-top: 1px solid var(--rule); }
+.exhibit tr:first-child > * { border-top: 0; }
+.exhibit th { width: 50%; font-weight: 500; }
+.exhibit .after { border-left: 1px solid var(--rule); }
+.exhibit .before { color: var(--muted); }
+.exhibit .num { text-align: right; font: 500 14px/1.5 var(--mono); }
+
+/* 03 Selected work */
+.card { transition: transform .2s; }
+.card:hover { transform: translateY(-2px); }
+.card h3 { margin-top: 14px; font: 600 24px/1.2 var(--sans); letter-spacing: -.015em; }
+.card p { margin-top: 16px; font-size: 17px; color: var(--muted); }
+.card-lead { background: var(--panel); border: 1px solid var(--ink); border-top-width: 4px; padding: 28px 24px; }
+.card-lead h3 { max-width: 820px; font: 700 clamp(28px, 3.6vw, 42px)/1.1 var(--sans); letter-spacing: -.02em; }
+.card-lead p { margin-top: 0; font-size: 18px; }
+.card-lead .two { margin-top: 28px; }
+.card-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 16px; }
+.card-pair { margin-top: 32px; gap: 32px; }
+.card-plain { border: 1px solid var(--rule-strong); padding: 28px 24px; display: flex; flex-direction: column; }
+.card-plain .exhibit { margin-top: 24px; align-self: stretch; }
+.proof { display: flex; flex-direction: column; gap: 8px; margin-top: 24px; font: 500 13px/1.5 var(--mono); }
+.proof li { display: flex; gap: 12px; }
+.proof li span:first-child { color: var(--blue); }
+.links { display: flex; flex-wrap: wrap; gap: 4px 28px; margin-top: auto; padding-top: 20px; font: 600 15px var(--sans); }
+.links a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Collapsible pane: blue "+" rotates to "x" when open */
+.pane { margin-top: 32px; border-top: 1px solid var(--rule-strong); border-bottom: 1px solid var(--rule); }
+.pane summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; min-height: 52px; }
+.pane summary::-webkit-details-marker { display: none; }
+.pane .plus { font: 400 24px/1 var(--sans); color: var(--blue); transition: transform .2s; }
+.pane[open] .plus { transform: rotate(45deg); }
+.pane p { padding-bottom: 20px; max-width: 780px; font-size: 16px; color: var(--muted); }
+
+/* 04 Track record */
+.track { background: var(--panel); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.track .two + .two { margin-top: 48px; padding-top: 48px; border-top: 1px solid var(--rule); }
+.track h3 { margin-top: 14px; font: 600 26px/1.2 var(--sans); letter-spacing: -.015em; }
+.track p { margin-top: 16px; color: var(--muted); }
+
+/* 05 How I work */
+.how ol { margin-top: 32px; max-width: 880px; font-size: 21px; line-height: 1.5; border-bottom: 1px solid var(--rule); }
+.how li { display: flex; gap: 24px; padding: 22px 0; border-top: 1px solid var(--rule); }
+.how li:first-child { border-top-color: var(--rule-strong); }
+.how li .label { color: var(--blue); padding-top: 8px; }
+
+/* 06 Closing band and footer */
+.close { background: var(--ink); color: var(--paper); }
+.close .label { color: var(--blue-on-ink); }
+.close-line { margin-top: 20px; max-width: 860px; font: 600 clamp(24px, 3vw, 34px)/1.25 var(--sans); letter-spacing: -.015em; }
+.close .btn { border-color: var(--paper); color: var(--paper); }
+.close .btn-ink { background: var(--paper); color: var(--ink); }
+.close-email { margin-top: 20px; font: 400 13px/1.6 var(--mono); color: rgba(241, 238, 232, .8); }
+.close-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; margin-top: 12px; font-size: 16px; color: rgba(241, 238, 232, .8); }
+.close-links a { color: var(--blue-on-ink); display: inline-flex; align-items: center; min-height: 44px; }
+.footer { border-top: 1px solid rgba(241, 238, 232, .2); padding: 22px 0 26px; font-size: 11px; line-height: 1.8; color: rgba(241, 238, 232, .8); }
+
+/* Wider screens */
+@media (min-width: 820px) {
+  .section { padding: 88px 0; }
+  .hero { padding: 96px 0 88px; }
+  h2 { font-size: 34px; margin-bottom: 44px; }
+  .nav-links a:not(.btn) { display: inline; }
+  .two { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; }
+  .card-pair { gap: 32px; }
+  .card-lead { padding: 40px; }
+  .card-plain { padding: 32px; }
+}
+
+/* Motion: hover lift and underline only, and off when the reader asks */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+  .btn:hover, .card:hover { transform: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- Nav -->
+<header class="nav">
+  <nav class="wrap nav-inner" aria-label="Primary">
+    <div class="brand">
+      <img src="wacker_mark_512.png" alt="" width="28" height="28" onerror="this.style.display='none'">
+      <span class="brand-name">Peter Hanselmann, CPA</span>
+      <span class="label label-muted brand-city">Chicago</span>
+    </div>
+    <div class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#track">Track record</a>
+      <a href="#how">How I work</a>
+      <a class="btn btn-ink btn-small" href="mailto:phanselm315@gmail.com">Email me</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<!-- 01 Hero -->
+<section class="wrap hero">
+  <div class="label label-blue">§01 · Finance operations</div>
+  <h1>I build finance operations that earn trust, and the systems that run them.</h1>
+  <p class="hero-sub">CPA. Fifteen years in private-capital finance, from audit and due diligence to running the finance function. Now in the Office of the CFO practice at Blue Ops Partners, building the tools our consultants run on.</p>
+  <div class="btn-row">
+    <a class="btn btn-ink" href="mailto:phanselm315@gmail.com">Email me</a>
+    <a class="btn btn-ghost" href="https://www.linkedin.com/in/peter-c-hanselmann-cpa/">Connect on LinkedIn</a>
+  </div>
+</section>
+
+<!-- 02 Seats I've held -->
+<section class="seats">
+  <div class="wrap">
+    <div class="label label-blue">§02 · Seats I've held</div>
+    <ul class="label">
+      <li>Auditor</li>
+      <li>Due diligence for institutional investors</li>
+      <li>Hedge fund CFO</li>
+      <li>Fund administration at scale</li>
+      <li>GP-side finance lead</li>
+      <li>Controller, ~3,300-entity investment program</li>
+      <li>Office of the CFO</li>
+    </ul>
+    <p class="seats-quote">"I've judged finance operations from the investor's side and built them from the inside. The common thread is whether the numbers can be trusted."</p>
+  </div>
+</section>
+
+<!-- 03 Selected work -->
+<section id="work" class="wrap section">
+  <div class="label label-blue">§03 · Selected work</div>
+  <h2>Three questions, three builds.</h2>
+
+  <!-- Exhibit 1, the lead card -->
+  <article class="card card-lead">
+    <div class="card-head">
+      <span class="label label-blue">Exhibit 1 · Remit-to-Cash</span>
+      <span class="label label-muted">Lead build</span>
+    </div>
+    <h3>Have we gotten paid what we are owed?</h3>
+    <div class="two">
+      <div>
+        <p>A PE-backed healthcare rollup buys clinics faster than it standardizes billing, so staff match payer remittances to bank deposits by hand and nobody can say quickly whether payers paid what they owe. I built a cash-application system that reads remittances, matches them to claims and deposits, and sends every exception to a person. It never posts cash on its own.</p>
+        <ol class="proof">
+          <li><span>01</span><span>Zero false auto-clears on a held-back test set</span></li>
+          <li><span>02</span><span>1,869 of 1,870 fields correct</span></li>
+          <li><span>03</span><span>I blocked my own next release when it failed three checks</span></li>
+        </ol>
+        <div class="links">
+          <!-- Walkthrough video link goes here when ready -->
+          <a href="https://github.com/phanselm315/Remit-to-Cash">See the code</a>
+        </div>
+      </div>
+      <div class="exhibit">
+        <table>
+          <thead><tr><th class="label label-muted">Before</th><th class="label label-blue after">After</th></tr></thead>
+          <tbody>
+            <tr><td class="before">Matching by hand, clinic by clinic</td><td class="after">Every remit matched or flagged daily</td></tr>
+            <tr><td class="before">Recoupments netted without anyone noticing</td><td class="after">Twelve exception types, each routed to a person</td></tr>
+            <tr><td class="before">Unapplied cash sitting in suspense</td><td class="after">Every extracted value cites its source on the page</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </article>
+
+  <div class="two card-pair">
+    <!-- Exhibit 2 -->
+    <article class="card card-plain">
+      <span class="label label-blue">Exhibit 2 · Office of the CFO skill suite, Blue Ops Partners</span>
+      <h3>How do you get a senior reviewer's judgment into the hands of 100 consultants?</h3>
+      <p>Templates carry the format of a board package or a cash forecast, but not the decisions behind it. I built a suite of Claude skills that holds each client's review judgment in one file a person approves, then runs the numbers deterministically.</p>
+      <div class="exhibit on-paper">
+        <table>
+          <thead><tr><th class="label label-muted">Before</th><th class="label label-blue after">After</th></tr></thead>
+          <tbody>
+            <tr><td class="before">Templates without the reasoning</td><td class="after">Judgment captured once, reviewed by a person</td></tr>
+            <tr><td class="before">Prior review calls lived in inboxes</td><td class="after">Same method across reporting, debt, cash and board work</td></tr>
+            <tr><td class="before">Every engagement started from zero</td><td class="after">Skills promoted to production only after team testing</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ol class="proof">
+        <li><span>01</span><span>14 skills</span></li>
+        <li><span>02</span><span>10 in production</span></li>
+        <li><span>03</span><span>Used by about 100 consultants</span></li>
+      </ol>
+      <!-- Case study link goes here when ready -->
+    </article>
+
+    <!-- Exhibit 3 -->
+    <article class="card card-plain">
+      <span class="label label-blue">Exhibit 3 · Forge</span>
+      <h3>Can an LP's number be traced back to the initiative that produced it?</h3>
+      <p>In a PE firm, operating results, valuations, fund accounting and LP reporting live in separate systems, reconciled by hand every quarter. Forge is a fund ledger where every figure is derived from one signed record of events, from a portfolio-company initiative to the LP statement.</p>
+      <div class="exhibit on-paper">
+        <table>
+          <thead><tr><th class="label label-muted">Before</th><th class="label label-blue after">After</th></tr></thead>
+          <tbody>
+            <tr><td class="before">Four systems, reconciled by hand</td><td class="after">One signed event log</td></tr>
+            <tr><td class="before">No trace from LP number to source</td><td class="after">Valuations, waterfalls and LP statements derived from it</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ol class="proof">
+        <li><span>01</span><span>Five demo funds rebuild identically from the log</span></li>
+        <li><span>02</span><span>600+ automated tests</span></li>
+        <li><span>03</span><span>Built on synthetic data</span></li>
+      </ol>
+      <div class="links">
+        <a href="https://github.com/phanselm315/Finance-Engineering">See the architecture</a>
+      </div>
+    </article>
+  </div>
+
+  <!-- Honest note on how the builds are made -->
+  <details class="pane" open>
+    <summary><span class="label">How these were built</span><span class="plus" aria-hidden="true">+</span></summary>
+    <p>I design and direct these builds and make every call the review gates escalate. Claude Code writes most of the code. All data is synthetic except where a tool is in real use.</p>
+  </details>
+</section>
+
+<!-- 04 Track record -->
+<section id="track" class="track section">
+  <div class="wrap">
+    <div class="label label-blue">§04 · Track record</div>
+    <h2>What changed, in dollars and days.</h2>
+
+    <div class="two">
+      <div>
+        <span class="label label-muted">Exhibit A · Global professional services firm</span>
+        <h3>A $9M modernization of a multi-billion-dollar investment program</h3>
+        <p>I ran accounting for the firm's in-house investment program, about 3,300 entities across 40+ fund-of-funds vintages with thousands of investors. I directed the move off a forty-year-old system and redesigned how cash moved between the firm and the program.</p>
+      </div>
+      <div class="exhibit">
+        <table>
+          <tbody>
+            <tr><td class="before">Manual processing</td><td class="num">cut ~70%</td></tr>
+            <tr><td class="before">Working capital released</td><td class="num">~$8M a year</td></tr>
+            <tr><td class="before">Capital-call cycle time</td><td class="num">cut 50%</td></tr>
+            <tr><td class="before">Audit and statement-prep cost</td><td class="num">down ~40%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="two">
+      <div>
+        <span class="label label-muted">Exhibit B · PE-backed manufacturer</span>
+        <h3>A family-founded manufacturer meets its first PE sponsor</h3>
+        <p>The company could not trust its own numbers. I rebuilt project costing and revenue recognition and put real sign-offs into the close.</p>
+      </div>
+      <div class="exhibit">
+        <table>
+          <tbody>
+            <tr><td class="before">Monthly close</td><td class="num">60 days to 9</td></tr>
+            <tr><td class="before">Audit and tax filings</td><td class="num">back on time</td></tr>
+            <tr><td class="before">Margin by customer and product</td><td class="num">visible for the first time</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 How I work -->
+<section id="how" class="wrap section how">
+  <div class="label label-blue">§05 · How I work</div>
+  <ol>
+    <li><span class="label">01</span><span>Start with the operating model: where the numbers come from, who owns them, what has to be true before they're reported.</span></li>
+    <li><span class="label">02</span><span>Keep the math in code that gives the same answer every time.</span></li>
+    <li><span class="label">03</span><span>Make every number traceable to its source.</span></li>
+    <li><span class="label">04</span><span>Put a person on every exception. Those are audit habits. AI made them cheaper to build.</span></li>
+  </ol>
+</section>
+
+</main>
+
+<!-- 06 Let's talk, then footer -->
+<section class="close">
+  <div class="wrap section">
+    <div class="label">§06 · Let's talk</div>
+    <p class="close-line">I'm interested in conversations about AI transformation in financial services and private capital, and about finance transformation leadership.</p>
+    <div class="btn-row">
+      <a class="btn btn-ink" href="mailto:phanselm315@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/peter-c-hanselmann-cpa/">Connect on LinkedIn</a>
+    </div>
+    <p class="close-email">phanselm315@gmail.com</p>
+    <div class="close-links">
+      <a href="https://github.com/phanselm315">GitHub</a>
+      <span>Résumé on request</span>
+    </div>
+  </div>
+  <footer class="footer">
+    <div class="wrap label">Peter Hanselmann, CPA · Chicago · Notre Dame BBA and M.S. Accountancy</div>
+  </footer>
+</section>
+
+</body>
+</html>

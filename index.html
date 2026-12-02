@@ -111,7 +111,7 @@ h2 { font: 700 30px/1.15 var(--sans); letter-spacing: -.02em; margin: 14px 0 36p
 .proof li span:first-child { color: var(--blue); }
 .links { display: flex; flex-wrap: wrap; gap: 4px 28px; margin-top: auto; padding-top: 20px; font: 600 15px var(--sans); }
 .links a { display: inline-flex; align-items: center; min-height: 44px; }
-.all-builds { margin-top: 28px; padding-top: 0; font-size: 16px; }
+.all-builds { margin: -20px 0 24px; padding-top: 0; font-size: 16px; }
 
 /* Collapsible pane: blue "+" rotates to "x" when open */
 .pane { margin-top: 32px; border-top: 1px solid var(--rule-strong); border-bottom: 1px solid var(--rule); }
@@ -218,11 +218,15 @@ h2 { font: 700 30px/1.15 var(--sans); letter-spacing: -.02em; margin: 14px 0 36p
   <div class="label label-blue">§03 · Selected work</div>
   <h2>Three questions, three builds.</h2>
 
+  <!-- One shared link for all three builds -->
+  <div class="links all-builds">
+    <a href="https://github.com/phanselm315/Finance-Engineering">See all three builds on GitHub</a>
+  </div>
+
   <!-- Exhibit 1, the lead card -->
   <article class="card card-lead">
     <div class="card-head">
       <span class="label label-blue">Exhibit 1 · Remit-to-Cash</span>
-      <span class="label label-muted">Lead build</span>
     </div>
     <h3>Have we gotten paid what we are owed?</h3>
     <div class="two">
@@ -294,11 +298,6 @@ h2 { font: 700 30px/1.15 var(--sans); letter-spacing: -.02em; margin: 14px 0 36p
         <li><span>03</span><span>Built on synthetic data</span></li>
       </ol>
     </article>
-  </div>
-
-  <!-- One shared link for all three builds -->
-  <div class="links all-builds">
-    <a href="https://github.com/phanselm315/Finance-Engineering">See all three builds on GitHub</a>
   </div>
 
   <!-- Honest note on how the builds are made -->

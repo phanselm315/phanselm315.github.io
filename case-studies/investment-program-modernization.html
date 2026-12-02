@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modernizing a multi-billion-dollar investment program | Peter Hanselmann, CPA</title>
+<meta name="description" content="Case study: a $9M modernization of a global professional services firm's in-house investment program, directed by Peter Hanselmann, CPA.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Modernizing a multi-billion-dollar investment program">
+<meta property="og:description" content="Case study: a $9M modernization of a global professional services firm's in-house investment program, directed by Peter Hanselmann, CPA.">
+<meta property="og:image" content="../wacker_mark_512.png">
+<link rel="icon" type="image/png" href="../wacker_mark_512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Spectral:ital,wght@0,400;0,500;1,400;1,500&display=swap">
+<style>
+/* Tokens: Wacker Advisors "Tick & Tie" */
+:root {
+  --paper: #F1EEE8; --panel: #F6F4EF; --ink: #26231D; --blue: #2E5F7E; --blue-hover: #24506C; --blue-on-ink: #A9C6DA;
+  --muted: rgba(38, 35, 29, 0.76); --rule: rgba(38, 35, 29, 0.14); --rule-strong: rgba(38, 35, 29, 0.4);
+  --sans: Archivo, system-ui, sans-serif; --serif: Spectral, Georgia, serif; --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--serif); font-size: 18px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+h1, h2, p, ol, ul { margin: 0; }
+a { color: var(--blue); text-underline-offset: 3px; transition: color .15s; }
+a:hover { color: var(--blue-hover); }
+a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+.label { font-family: var(--mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+.label-blue { color: var(--blue); }
+.label-muted { color: var(--muted); }
+.btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 1px solid var(--ink); border-radius: 2px; font: 600 15px var(--sans); text-decoration: none; transition: transform .15s, background .15s; }
+.btn:hover { transform: translateY(-1px); }
+.btn-ink { background: var(--ink); color: var(--paper); }
+.btn-ink:hover { background: #3B372E; color: var(--paper); }
+.btn-small { padding: 0 16px; font-size: 14px; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+
+/* Nav */
+.nav { border-bottom: 1px solid var(--rule); }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px 20px; padding-top: 14px; padding-bottom: 14px; }
+.brand { display: flex; align-items: center; gap: 12px; color: var(--ink); text-decoration: none; }
+.brand:hover { color: var(--ink); }
+.brand img { height: 28px; width: auto; display: block; }
+.brand-name { font: 700 17px var(--sans); letter-spacing: -.01em; }
+.nav-links { display: flex; align-items: center; gap: 28px; }
+.nav-links a:not(.btn) { font: 500 15px var(--sans); color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+.nav-links a:not(.btn):hover { text-decoration: underline; }
+
+/* Case study header */
+.cs-head { padding-top: 64px; padding-bottom: 40px; border-bottom: 1px solid var(--rule-strong); }
+.cs-head h1 { margin-top: 18px; max-width: 900px; font: 700 clamp(32px, 4.6vw, 54px)/1.08 var(--sans); letter-spacing: -.025em; }
+.cs-lead { margin-top: 24px; max-width: 720px; font-size: 20px; line-height: 1.55; color: var(--muted); }
+
+/* Body */
+.cs-body { max-width: 720px; padding-top: 24px; padding-bottom: 72px; }
+.cs-body h2 { margin-top: 48px; font: 600 24px/1.2 var(--sans); letter-spacing: -.015em; }
+.cs-body p { margin-top: 16px; }
+.cs-body ul, .cs-body ol { padding: 0; list-style: none; margin-top: 16px; display: flex; flex-direction: column; gap: 12px; }
+.cs-body ul li { padding-left: 20px; position: relative; }
+.cs-body ul li::before { content: ""; position: absolute; left: 2px; top: .72em; width: 8px; height: 1px; background: var(--blue); }
+.cs-body ol { counter-reset: step; }
+.cs-body ol li { counter-increment: step; display: grid; grid-template-columns: 32px minmax(0, 1fr); }
+.cs-body ol li::before { content: counter(step, decimal-leading-zero); font: 500 13px/2.2 var(--mono); color: var(--blue); }
+.cs-body strong { font-weight: 500; }
+
+/* Exhibit tables */
+.exhibit { margin-top: 20px; background: var(--panel); border: 1px solid var(--rule-strong); }
+.exhibit table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.45; }
+.exhibit th, .exhibit td { text-align: left; vertical-align: top; padding: 12px 16px; border-top: 1px solid var(--rule); }
+.exhibit tr:first-child > * { border-top: 0; }
+.exhibit th { width: 40%; font-weight: 500; }
+.exhibit td + td, .exhibit th + th { border-left: 1px solid var(--rule); }
+.exhibit .num { text-align: right; font: 500 14px/1.5 var(--mono); }
+.back { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--rule); font: 600 15px var(--sans); }
+.back a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Closing band and footer */
+.close { background: var(--ink); color: var(--paper); }
+.close .label { color: var(--blue-on-ink); }
+.close-inner { padding-top: 64px; padding-bottom: 64px; }
+.close-line { margin-top: 20px; max-width: 860px; font: 600 clamp(22px, 2.6vw, 30px)/1.25 var(--sans); letter-spacing: -.015em; }
+.close .btn { border-color: var(--paper); color: var(--paper); }
+.close .btn-ink { background: var(--paper); color: var(--ink); }
+.footer { border-top: 1px solid rgba(241, 238, 232, .2); padding: 22px 0 26px; font-size: 11px; line-height: 1.8; color: rgba(241, 238, 232, .8); }
+
+@media (min-width: 820px) {
+  .cs-head { padding-top: 88px; padding-bottom: 56px; }
+  .cs-body { padding-bottom: 96px; }
+  .close-inner { padding-top: 88px; padding-bottom: 88px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } .btn:hover { transform: none; } }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <nav class="wrap nav-inner" aria-label="Primary">
+    <a class="brand" href="../">
+      <img src="../wacker_mark_512.png" alt="Brand mark" width="28" height="28">
+      <span class="brand-name">Peter Hanselmann, CPA</span>
+    </a>
+    <div class="nav-links">
+      <a href="../#work">All work</a>
+      <a class="btn btn-ink btn-small" href="mailto:phanselm315@gmail.com">Email me</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+<section class="cs-head"><div class="wrap">
+  <div class="label label-blue">Case study · Exhibit A</div>
+  <h1>Modernizing a multi-billion-dollar investment program</h1>
+  <p class="cs-lead">A global professional services firm moved its in-house investment program off a forty-year-old system in a $9M modernization. I directed it, then stayed 19 months past cutover until the team could run the program and supervise others without me.</p>
+</div></section>
+
+<article class="wrap"><div class="cs-body">
+  <h2>The situation</h2>
+  <p>I ran accounting for the program: about 3,300 entities across 40+ fund-of-funds vintages, with thousands of investors. The program has run since 1978 and forms a new series partnership for every investment. The system of record was forty years old. Funding was a mess: cash passed back and forth between our department and the firm's accounts receivable and accounts payable teams. We were running an investment program inside a general ledger built for a different business.</p>
+  <h2>Discovery</h2>
+  <p>I joined in February 2022 in an audit-style role, working alongside the team before I managed it. My job was to set up financial statement preparation with the firm, and to bring the operations and reporting teams' controls for financial reporting up to date. I took over the team unofficially that July and officially in September. I tested the process before I owned it, so I knew where it broke before I had any stake in defending it.</p>
+  <p>What I found made the case for change:</p>
+  <ul>
+    <li><strong>Quarterly reporting was slow and inaccurate.</strong> Three or four people spent two months of every quarter downloading capital statements from portals and typing in the NAVs. That work is now automated.</li>
+    <li><strong>The data was old.</strong> Records for securities and direct investments went back to the program's first years, and much of it had never been cleaned.</li>
+    <li><strong>Volume outran capacity.</strong> Deal activity spiked around 2020, just as a team already stretched thin was moving to electronic processes and the cloud.</li>
+    <li><strong>Commitment splits were hard to defend.</strong> We allocated closed-end fund commitments to individual partners deal by deal, on limited information, and still had to meet an auditor's standard for reasonableness.</li>
+  </ul>
+  <h2>Who it had to work for</h2>
+  <div class="exhibit"><table><thead><tr><th class="label label-muted">Group</th><th class="label label-muted">What they needed</th></tr></thead><tbody><tr><td>The accounting team</td><td class="">A process they could run and review without heroics</td></tr><tr><td>Thousands of investors</td><td class="">Capital calls and statements that were right and on time</td></tr><tr><td>Firm leadership</td><td class="">An investment committee of senior partners who are also investors, and in effect the owners. They approved the $9M together with the program's senior sponsor.</td></tr><tr><td>Auditors</td><td class="">A trail from each statement back to its source</td></tr></tbody></table></div>
+  <p>One constraint shaped everything. The program invests alongside the firm's own clients, and the client relationship comes first. We had to get the cash and the reporting we needed without putting weight on those relationships.</p>
+  <h2>The pilot</h2>
+  <p>We piloted with qualified purchasers before moving the full investor base. Investors wanted to see an opportunity in their inbox, commit with a click, and sign. Everything behind that, including the legal entity formed for each investment, would be automated. Before go-ahead we had to prove three things. Most people could follow the instructions without help. No one was committed to something they did not choose, or left out of something they did. The documents and the technology worked.</p>
+  <p>We ran the pilot in parallel with the legacy ERP, which also trained the team on the new offering process. About 25 people took part, across about 40 accounts, from August through December 2022.</p>
+  <h2>What changed</h2>
+  <ul>
+    <li>The program moved off the legacy ERP onto Dynamo. Monthly stakeholder reviews with Dynamo kept the sponsor and the wider team current.</li>
+    <li>I redesigned how cash moved between the firm and the program.</li>
+    <li>Valuations of private securities and portfolio companies stayed manual on purpose. Through an SPV or a GP vehicle you often cannot tell where a holding sits in the capital stack, or whether two vehicles hold the same security. We pull what we can from sponsor financials and apply a documented, conservative fair-value policy.</li>
+  </ul>
+  <h2>Cutover was the midpoint</h2>
+  <p>We cut over in May 2024. The system was working, but the team was not yet ready to own it.</p>
+  <p>From there the job was the people: changing the culture, revamping processes, working with each person, and training. The bar was that they could supervise others, which is a higher bar than doing the work themselves.</p>
+  <p>That took until December 2025. Only then could I move on.</p>
+  <h2>Results</h2>
+  <div class="exhibit"><table><thead><tr><th class="label label-muted">Measure</th><th class="label label-muted">Change</th></tr></thead><tbody><tr><td>Manual processing</td><td class="num">cut ~70%</td></tr><tr><td>Working capital released</td><td class="num">~$8M a year</td></tr><tr><td>Capital-call cycle time</td><td class="num">cut 50%</td></tr><tr><td>Audit and statement-prep cost</td><td class="num">down ~40%</td></tr></tbody></table></div>
+  <h2>What I took from it</h2>
+  <p>The cutover date is not the finish line. Plan for the months after it, because adoption is where the result is won or lost.</p>
+  <p class="back"><a href="../#work">Back to all work</a></p>
+</div></article>
+</main>
+
+<section class="close">
+  <div class="wrap close-inner">
+    <div class="label">Let's talk</div>
+    <p class="close-line">I'm interested in conversations about AI transformation in financial services and private capital, and about finance transformation leadership.</p>
+    <div class="btn-row">
+      <a class="btn btn-ink" href="mailto:phanselm315@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/peter-c-hanselmann-cpa/">Connect on LinkedIn</a>
+    </div>
+  </div>
+  <footer class="footer">
+    <div class="wrap label">Peter Hanselmann, CPA · Chicago · Notre Dame BBA and M.S. Accountancy</div>
+  </footer>
+</section>
+
+</body>
+</html>

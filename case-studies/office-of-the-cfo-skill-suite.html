@@ -15,15 +15,15 @@
 <meta property="og:image:alt" content="Peter Hanselmann, CPA. Building better businesses through finance, operations and technology.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://peterhanselmann.github.io/case-studies/office-of-the-cfo-skill-suite.html">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2326231D'/%3E%3Cpath d='M8 17l6 6L25 9' fill='none' stroke='%23F1EEE8' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230E1F3B'/%3E%3Cpath d='M8 17l6 6L25 9' fill='none' stroke='%23E3C06C' stroke-width='3.5'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Spectral:ital,wght@0,400;0,500;1,400;1,500&display=swap">
 <style>
-/* Tokens: Wacker Advisors "Tick & Tie" */
+/* Tokens: navy and gold */
 :root {
-  --paper: #F1EEE8; --panel: #F6F4EF; --ink: #26231D; --blue: #2E5F7E; --blue-hover: #24506C; --blue-on-ink: #A9C6DA;
-  --muted: rgba(38, 35, 29, 0.76); --rule: rgba(38, 35, 29, 0.14); --rule-strong: rgba(38, 35, 29, 0.4);
+  --paper: #FFFFFF; --panel: #F3F5F9; --ink: #0E1F3B; --blue: #1D4E89; --blue-hover: #153B69; --blue-on-ink: #E3C06C;
+  --muted: rgba(14, 31, 59, 0.76); --rule: rgba(14, 31, 59, 0.14); --rule-strong: rgba(14, 31, 59, 0.4);
   --sans: Archivo, system-ui, sans-serif; --serif: Spectral, Georgia, serif; --mono: "IBM Plex Mono", ui-monospace, monospace;
 }
 * { box-sizing: border-box; }
@@ -39,7 +39,7 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 .btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 1px solid var(--ink); border-radius: 2px; font: 600 15px var(--sans); text-decoration: none; transition: transform .15s, background .15s; }
 .btn:hover { transform: translateY(-1px); }
 .btn-ink { background: var(--ink); color: var(--paper); }
-.btn-ink:hover { background: #3B372E; color: var(--paper); }
+.btn-ink:hover { background: #1C3360; color: var(--paper); }
 .btn-small { padding: 0 16px; font-size: 14px; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
 
@@ -139,7 +139,7 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 .close .btn { border-color: var(--paper); color: var(--paper); }
 .close .btn-ink { background: var(--paper); color: var(--ink); }
 .footer .label { font-size: 14px; font-weight: 500; color: inherit; }
-.footer { border-top: 1px solid rgba(241, 238, 232, .2); padding: 22px 0 26px; font-size: 14px; line-height: 1.8; color: rgba(241, 238, 232, .8); }
+.footer { border-top: 1px solid rgba(255, 255, 255, .2); padding: 22px 0 26px; font-size: 14px; line-height: 1.8; color: rgba(255, 255, 255, .8); }
 
 @media (min-width: 820px) {
   .cs-head { padding-top: 88px; padding-bottom: 56px; }
@@ -147,6 +147,29 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
   .close-inner { padding-top: 88px; padding-bottom: 88px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } .btn:hover { transform: none; } }
+
+/* Navy and gold: gold marks the evidence and the action, navy carries the rest */
+:root { --gold: #C4973A; --gold-ink: #7F5B0E; --gold-on-ink: #E3C06C; }
+.nav, .hero-band, .cs-head { background: var(--ink); color: #fff; }
+.nav { border-bottom-color: rgba(255, 255, 255, .18); }
+.nav .brand, .nav .brand:hover, .nav .nav-links a:not(.btn) { color: #fff; }
+.nav .btn-ink, .hero-band .btn-ink, .close .btn-ink { background: var(--gold-on-ink); border-color: var(--gold-on-ink); color: var(--ink); }
+.nav .btn-ink:hover, .hero-band .btn-ink:hover, .close .btn-ink:hover { background: #F0D591; color: var(--ink); }
+.hero-band .btn-ghost { border-color: rgba(255, 255, 255, .7); color: #fff; }
+.hero-band .btn-ghost:hover { background: rgba(255, 255, 255, .1); color: #fff; }
+.hero-band .hero-sub + .hero-sub, .cs-head .cs-lead { color: rgba(255, 255, 255, .82); }
+.cs-head .cs-now { color: #fff; }
+.cs-head .label-blue { color: var(--gold-on-ink); }
+.nav a:focus-visible, .hero-band a:focus-visible, .cs-head a:focus-visible, .close a:focus-visible { outline-color: var(--gold-on-ink); }
+.hero-band .tie a:focus-visible { outline-color: var(--blue); }
+.tie { color: var(--ink); background: #fff; border-color: #fff; border-top-color: var(--gold-on-ink); }
+/* One box style: thin navy outline, gold top edge. Emphasis box: navy fill, gold border. */
+.tie, .exhibit, .cols, .card-lead, .card-plain, .cs-body .flow { border: 1px solid rgba(14, 31, 59, .4); border-top: 4px solid var(--gold); }
+.hero-band .tie { border-color: #fff; border-top-color: var(--gold-on-ink); }
+.review, .cs-body .flow .person { background: var(--ink); color: #fff; box-shadow: inset 0 0 0 3px var(--gold-on-ink); }
+.review strong, .flow .person strong, .cs-body .flow .person::before { color: var(--gold-on-ink); }
+.together, .loop { border-left-color: var(--gold); }
+.how li .label, .proof li span:first-child, .pane .plus { color: var(--gold-ink); }
 </style>
 </head>
 <body>
@@ -158,7 +181,7 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
     </a>
     <div class="nav-links">
       <a href="../#work">All work</a>
-      <a class="btn btn-ink btn-small" href="mailto:phanselm315@gmail.com">Email me</a>
+      <a class="btn btn-ink btn-small" href="mailto:peter@wackeradvisors.com">Email me</a>
     </div>
   </nav>
 </header>
@@ -184,7 +207,7 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 <p>The model reads documents, extracts terms, and flags conflicts and gaps. It never types a figure. Every number is a pointer to a source cell, a cited page, or a script's output. Similarly, everything can be traced back to a source calculation and to any judgment or decision behind it.</p>
   <p>A missing value stays empty and becomes an open item. Nothing is filled with a plausible number, and nothing is plugged to make a check pass.</p>
 </div></section>
-<section class="run"><h2>How a run works</h2><p class="run-lead">Eight steps. The blue one is where everything waits for a person.</p>
+<section class="run"><h2>How a run works</h2><p class="run-lead">Eight steps. The navy one is where everything waits for a person.</p>
 <ol class="flow">
     <li><span><strong>Drop the inputs in.</strong> The consultant adds the client files. Nothing runs without them.</span></li>
     <li><span><strong>Survey the inputs.</strong> A script opens every file and flags what silently corrupts output: hidden rows in totals, units in thousands, totals that do not foot.</span></li>
@@ -233,7 +256,7 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
   <div class="wrap close-inner">
     <p class="close-line">Working through something complicated in a business you own, run or back? I'm happy to share what I'd check first.</p>
     <div class="btn-row">
-      <a class="btn btn-ink" href="mailto:phanselm315@gmail.com">Email me</a>
+      <a class="btn btn-ink" href="mailto:peter@wackeradvisors.com">Email me</a>
       <a class="btn" href="https://www.linkedin.com/in/peter-c-hanselmann-cpa/">Connect on LinkedIn</a>
     </div>
   </div>
